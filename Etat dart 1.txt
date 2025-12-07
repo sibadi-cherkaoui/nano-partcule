@@ -1,0 +1,2 @@
+Frequent hotspots pose a significant challenge for chip thermal management. Conventional microchannel with
+fixed structure cannot deal with random hotspots
